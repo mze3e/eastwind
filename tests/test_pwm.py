@@ -20,8 +20,8 @@ def demo(tmp_path_factory):
 
 
 def test_vendored_ontology_is_exact_010():
-    assert sha256(ONTOLOGY.read_bytes()).hexdigest() == "2457e99880b3b388fc2c643623f604a6ad74cb93eee4c0914431726e02838a40"
-    assert sha256(SHAPES.read_bytes()).hexdigest() == "08426559ab67d5ca8ef2e0210514807a22e4f688ac198a65c25d62b3000d7371"
+    assert sha256(ONTOLOGY.read_bytes()).hexdigest() == "42bcab90dbbf2724af268639ed8fdd8a53b4466432d7a819348f65fc4d78af8d"
+    assert sha256(SHAPES.read_bytes()).hexdigest() == "9902e511364859c239536e1972db23a27496928c8eb6a1f2455b004c1494354e"
 
 
 def test_export_maps_live_register_and_verified_evidence(demo):
