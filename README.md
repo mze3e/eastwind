@@ -82,11 +82,11 @@ Dependencies come from `pyproject.toml` and `uv.lock`; optional development and 
 
 The console speaks the same plain English as the walkthrough. Each page opens with what happened, in a sentence, and the raw detail (rule codes, JSON, field tables) sits under **Show the mechanics**. It runs no script and loads nothing from elsewhere. Its pages are grouped as Know, Do and Prove, like the story.
 
-To see how the agent uses permitted context, acts within its mandate, and leaves a verifiable record, go to **Admin > Guided tour**:
+The console tour uses the same Know, Do, Prove labels as the walkthrough. Go to **Admin > Guided tour** (`http://127.0.0.1:8090/tour` locally, `/admin/tour` on the public demo); on the public demo it links to `/story/`, and the walkthrough links back to the tour:
 
-1. **Permitted context:** compare the relationship manager and agent in **What can it see?**, then run **client-review** in **Run a task**. The agent sees masked or denied fields; the policy decision precedes retrieval. The **research** task checks the house-view source.
-2. **Mandated action:** inspect **Your AI colleague**, then run **rebalance**. The proposal waits in **Waiting for a person**. Approve or deny it to resume the run. To test release controls, approve a new proposal without releasing it, engage the **Emergency stop**, then resolve it with approve. The stopped proposal is withheld.
-3. **Provable record:** open **The receipt**, check the seals, and edit a copy in the tamper demonstration. Use **Would we decide the same?** for a decision and **Rebuild what happened** for a review interaction. Missing evidence remains identified as missing. **AI passport** holds the PWM register.
+1. **Know:** compare the relationship manager and agent in **What can it see?**, then run **client-review** in **Run a task**. The agent sees masked or denied fields; the policy decision precedes retrieval. The **research** task checks the house-view source.
+2. **Do:** inspect **Your AI colleague**, then run **rebalance**. The proposal waits in **Waiting for a person**. Approve or deny it to resume the run. To test release controls, approve a new proposal without releasing it, engage the **Emergency stop**, then resolve it with approve. The stopped proposal is withheld.
+3. **Prove:** open **The receipt**, check the seals, and edit a copy in the tamper demonstration. Use **Would we decide the same?** for a decision and **Rebuild what happened** for a review interaction. Missing evidence remains identified as missing. **AI passport** holds the PWM register.
 
 **Spending limits** shows run limits and consumption. Set the call budget in the task form; a limit of two demonstrates exhaustion. The kill-switch, MCP, and degraded-mode drills use isolated stores. The admin switch governs the admin store and its pending approvals.
 

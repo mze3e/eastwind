@@ -229,3 +229,6 @@ body[data-size="phone"] .mapbar { flex-wrap: nowrap; overflow-x: auto; scrollbar
 body[data-size="phone"] .mapbar button { flex: none; min-height: 36px; }
 @media (hover: none) { .choices button:hover { transform: none; } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+.tools .tour-link { color: inherit; font: inherit; font-size: .85rem; opacity: .85; margin-right: .4rem; align-self: center; }
+.tools .tour-link[hidden] { display: none; }

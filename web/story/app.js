@@ -34,6 +34,8 @@ async function boot() {
     return;
   }
   const { data, story } = payload;
+  // Link to the console tour only where the site was deployed with the console.
+  $('tour-link').hidden = !story.meta.console;
 
   // ------------------------------------------------------------ steps and paths
   const steps = [];

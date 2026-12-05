@@ -206,20 +206,24 @@ def create_app(root: Path, token: str = "", *, public_demo: bool = False, prefix
     @app.get("/tour", response_class=HTMLResponse)
     def tour():
         steps = grid(
-            card(h("p", "Permitted context", cls="kick know"), h("h3", "Who may see what"),
+            card(h("p", "Know", cls="kick know"), h("h3", "What it may see"),
                  para("Compare the relationship manager and the AI colleague on ", h("a", "What can it see?", href=u("/policies")),
                       ", then ", h("a", "review a client", href=u("/workflows")), ". The AI is given masked or blocked fields, and the "
                       "check comes before anything is fetched. Research shows the approved-source check.")),
-            card(h("p", "Mandated action", cls="kick do"), h("h3", "What it may do"),
+            card(h("p", "Do", cls="kick do"), h("h3", "What it may do"),
                  para("Meet the colleague on ", h("a", "Your AI colleague", href=u("/agents")), ", then prepare a trade proposal. It waits in ",
                       h("a", "Waiting for a person", href=u("/approvals")), ". To test release controls, approve one without releasing it, "
                       "engage the ", h("a", "emergency stop", href=u("/kill-switch")), ", then approve: the action is withheld. Release the stop afterwards.")),
-            card(h("p", "Provable record", cls="kick prove"), h("h3", "What we can show"),
+            card(h("p", "Prove", cls="kick prove"), h("h3", "What we can show"),
                  para("Open ", h("a", "The receipt", href=u("/evidence")), " to check the seals and try to change history on a copy. "
                       "Use ", h("a", "Would we decide the same?", href=u("/replay")), " and ", h("a", "Rebuild what happened", href=u("/reconstruction")),
                       ". Anything that was not recorded stays visibly missing.")))
-        return page("Guided tour", para("Three steps, with synthetic data: permitted context, mandated action, and a provable record.", cls="lede"),
+        story = para("Prefer pictures? ", h("a", "Watch the 3D walkthrough", href="/story/"),
+                     " tells the same Know, Do, Prove story.") if public_demo else None
+        return page("Guided tour: Know, Do, Prove",
+                    para("Three steps, with synthetic data. Know what it may see, Do what it may do, Prove what we can show.", cls="lede"),
                     steps, para("Also: ", h("a", "Spending limits", href=u("/budgets")), " and ", h("a", "AI passport", href=u("/pwm")), "."),
+                    story,
                     active="/tour")
 
     # -------------------------------------------------------------- the colleague

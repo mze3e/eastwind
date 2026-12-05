@@ -53,7 +53,9 @@ def test_pages_roles_and_tour(client):
     assert 'account_holdings' in agent and 'lineage' in agent.lower()
     assert client.get('/policies?role=unknown').status_code == 400
     tour = client.get('/tour').text
-    for section in ['Permitted context', 'mandated action', 'provable record', '/policies', '/approvals', '/evidence']:
+    assert 'Guided tour: Know, Do, Prove' in tour
+    assert 'Permitted context' not in tour
+    for section in ['>Know<', '>Do<', '>Prove<', 'What it may see', 'What it may do', 'What we can show', '/policies', '/approvals', '/evidence']:
         assert section in tour
 
 
