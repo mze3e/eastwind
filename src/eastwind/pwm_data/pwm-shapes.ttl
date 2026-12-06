@@ -35,7 +35,7 @@
     dcterms:title "Private Wealth Management Ontology: SHACL shapes"@en ;
     dcterms:description "Data rules for the Private Wealth Management Ontology 0.10. Shapes stay generic; a firm adds its own thresholds and jurisdiction rules in a separate shapes graph."@en ;
     dcterms:creator "Ahmed Muzammil" ;
-    dcterms:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dcterms:license <https://opensource.org/licenses/MIT> ;
     dcterms:requires <https://ahmedmuzammil.com/ontology/pwm/0.10> ;
     sh:declare [ sh:prefix "prov" ; sh:namespace "http://www.w3.org/ns/prov#"^^xsd:anyURI ] ;
     sh:declare

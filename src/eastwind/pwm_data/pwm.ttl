@@ -83,7 +83,8 @@
     dcterms:creator "Ahmed Muzammil" ;
     dcterms:created "2026-11-02"^^xsd:date ;
     dcterms:modified "2026-11-19"^^xsd:date ;
-    dcterms:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dcterms:license <https://opensource.org/licenses/MIT> ;
+    dcterms:rights "Versions published before 6 Dec 2026 were released under CC BY-SA 4.0."@en ;
     dcterms:source <https://github.com/edmcouncil/fibo> , <https://github.com/mze3e/kognita> ;
     vann:preferredNamespacePrefix "pwm" ;
     vann:preferredNamespaceUri "https://ahmedmuzammil.com/ontology/pwm#" ;
@@ -121,6 +122,7 @@ dcterms:created a owl:AnnotationProperty .
 dcterms:modified a owl:AnnotationProperty .
 dcterms:date a owl:AnnotationProperty .
 dcterms:license a owl:AnnotationProperty .
+dcterms:rights a owl:AnnotationProperty .
 dcterms:source a owl:AnnotationProperty .
 vann:preferredNamespacePrefix a owl:AnnotationProperty .
 vann:preferredNamespaceUri a owl:AnnotationProperty .
