@@ -1,0 +1,69 @@
+# Proposal for a connected Eastwind demonstration
+
+## Decision requested
+
+Approve a local, reversible client-review demonstration before changing
+Eastwind's implementation. Keep the offline workflows available until the
+connected path passes the same checks. This proposal does not change the
+published demo or its dependency pins.
+
+## What a reviewer would see
+
+A relationship manager requests a client briefing. Kontexa runs the agent
+with a Kognita credential and a bound run. Kognita checks identity, purpose,
+delegation, policy and budget before releasing any model or tool request.
+Kognos returns only cited passages from the entitled collection and zone in
+the connected Markdown vault. The briefing shows the source, section and
+rule references. A visitor repeating the request sees the refusal and the
+applicable rule without opening the vault.
+
+The agent suggests a relationship note. A different person inspects the
+exact inference and signs it with their own key. Kognita checks the signature
+and governs proposal and application separately. The proposal alone creates
+no Markdown. After approval, the new note is searchable by the authorized
+manager. A changed note, an expired signature or a stopped run cannot use
+that release. The operator can verify the resulting evidence and see an
+edited export fail verification.
+
+## Which parts are real
+
+- Eastwind provides the fictional scenario, existing workflow commands and
+  local admin screens. Start with client review, research and evidence export.
+- Kontexa supplies the runtime and tool client. The agent has no provider
+  key, independent network route or filesystem access to the vault.
+- Kognita owns decisions, human approvals, run controls and evidence. Its
+  proxy is the only route to the deterministic model endpoint and Kognos.
+- Kognos owns document import and retrieval. Preserve section locators,
+  classification floors, approval status, source revocations and validity.
+  The import step produces passages for review before any authorized write.
+- PWM validates the shape of exported records. A valid shape grants no
+  authority. Keep the existing PWM export and validation commands.
+
+Clients, holdings, model replies, prices and any proposed trades remain
+synthetic. No live provider, account, trade or publication is required.
+Label any remaining stand-in at its point of use.
+
+## Acceptance
+
+1. Run both roles through the existing client-review workflow and repeat
+   in the local admin interface. The visitor must cause zero retrievals.
+2. Reject an unapproved research source, an out-of-zone passage, a revoked
+   document, a direct connected-vault call and an attempt to supply scope.
+3. Exercise the signed write, approval, retry, restart and emergency stop.
+   Check the resulting file count, citations and approval identities.
+4. Verify the original evidence export with both verifiers and reject the
+   edited copy. Validate the PWM export. Show the decision and evidence
+   references separately from the Kontexa run log.
+5. Run all existing workflows and tests. With Kognita unavailable the
+   connected demo must stop without falling back to a direct connection.
+
+## Cutover and rollback
+
+Use sibling checkouts in an isolated development environment first.
+Eastwind currently pins Kognita 0.9.0, including its optional Docling extra.
+Migrate the ask, retrieve, index_item, ingest, HashingEmbedder, KnowledgeItem
+and source consumers together. Keep existing search until the replacements
+pass the entitlement and evidence tests. Keep the existing demo database
+and vault separate from the new fixtures so rollback only requires switching
+back to the previous checkout. A change to the release pins needs a separate
+owner decision. Do not deploy from this proposal.
