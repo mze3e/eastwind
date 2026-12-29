@@ -67,3 +67,27 @@ pass the entitlement and evidence tests. Keep the existing demo database
 and vault separate from the new fixtures so rollback only requires switching
 back to the previous checkout. A change to the release pins needs a separate
 owner decision. Do not deploy from this proposal.
+
+## Acceptance checks before implementation
+
+Demonstrate a real model turn with matching identity headers and verifiable
+decision and evidence IDs. A scripted model does not satisfy this check.
+Suspend the mounted tool in Kontexa, record the signed human approval in
+Kognita and resume the original checkpoint through the MCP proxy. Confirm
+the checkpoint cannot be reused.
+
+Use two fictional clients with separate live delegations and runs. Reject
+overlapping foreign write grants. With matching read collections and zones,
+verify that neither direct passage retrieval nor search reveals the other
+client's text or citations. Test a stop immediately before write release.
+
+Authenticate the requester, verifier and approver. The verifier must be
+independent of the requester and the agent. The verifier may approve
+separately using a fresh signature for each decision. Reject aliases,
+expired signatures and changes to the signed content.
+
+If a write is pending after restart, pause the run and preserve the vault,
+proposal ledger and evidence database. Verify the chain and compare the
+proposal identifier, applied status and note hash. Keep uncertain work
+blocked for an accountable operator. Only evidence that the write never
+began permits a fresh authorization. Never clear the barrier by hand.
