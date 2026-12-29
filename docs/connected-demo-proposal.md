@@ -91,3 +91,17 @@ proposal ledger and evidence database. Verify the chain and compare the
 proposal identifier, applied status and note hash. Keep uncertain work
 blocked for an accountable operator. Only evidence that the write never
 began permits a fresh authorization. Never clear the barrier by hand.
+
+### Cancellation before write
+
+Use SQLite evidence for mounted writes. Pause the run or expire its
+deadline after approval but before the final write gate. Verify that
+no note exists and that the chain records WRITE_NOT_STARTED for that
+approval. Restore authority, request a fresh approval and confirm that
+exact retries share one pending approval. Only the newly signed approval
+may produce the single note. Repeat after the gate has been claimed and
+verify that an uncertain outcome stays blocked for reconciliation.
+
+Check enrolled signing keys against the human directory. Unicode
+normalization cannot establish that visually similar names belong to
+different people.
