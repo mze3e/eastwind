@@ -105,3 +105,13 @@ verify that an uncertain outcome stays blocked for reconciliation.
 Check enrolled signing keys against the human directory. Unicode
 normalization cannot establish that visually similar names belong to
 different people.
+
+### Parallel traffic acceptance
+
+Keep mounted writes disabled until the paired revisions pass a file-backed
+SQLite test through the real HTTP proxy. Start one approved apply alongside
+four authorized identity reads, repeat with fresh proposals and check all
+five replies each time. Require exactly one note, one completed tool event
+and one settled release per apply, a valid evidence chain, no pending
+actions and refusal on replay. If delivery is uncertain, stop writes and
+reconcile the vault, pending actions and evidence before proceeding.
